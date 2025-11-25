@@ -1,4 +1,5 @@
-# Генератор отчетов
+# Генератор отчетов<img width="771" height="791" alt="image" src="https://github.com/user-attachments/assets/ecaedadd-0268-44c6-977d-c4beb79738d6" />
+
 
 Скрипт для генерации отчетов из CSV файлов с данными о сотрудниках.
 
@@ -49,3 +50,4 @@ reports = {
 pytest
 pytest --cov=. --cov-report=term-missing
 ```
+
